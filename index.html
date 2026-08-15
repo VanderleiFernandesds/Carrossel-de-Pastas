@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrossel de Pastas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <section
+        class="carousel"
+        aria-label="Carrossel de pastas"
+        aria-roledescription="carrossel"
+        tabindex="0"
+      >
+        <button
+          class="carousel-arrow carousel-arrow--prev"
+          type="button"
+          aria-label="Pasta anterior"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M15 6L9 12L15 18"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+
+        <div class="carousel-track">
+          <div class="stack-card folder-yellow" data-index="0">
+            <div class="folder">
+              <div class="folder-back"></div>
+              <div class="sheet">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="folder-front"></div>
+            </div>
+          </div>
+
+          <div class="stack-card folder-blue" data-index="1">
+            <div class="folder">
+              <div class="folder-back"></div>
+              <div class="sheet">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="folder-front"></div>
+            </div>
+          </div>
+
+          <div class="stack-card folder-purple" data-index="2">
+            <div class="folder">
+              <div class="folder-back"></div>
+              <div class="sheet">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="folder-front"></div>
+            </div>
+          </div>
+
+          <div class="stack-card folder-pink" data-index="3">
+            <div class="folder">
+              <div class="folder-back"></div>
+              <div class="sheet">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="folder-front"></div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-arrow carousel-arrow--next"
+          type="button"
+          aria-label="Próxima pasta"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M9 6L15 12L9 18"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+
+        <div class="carousel-dots" role="tablist" aria-label="Selecionar pasta">
+          <button
+            class="dot"
+            type="button"
+            role="tab"
+            data-index="0"
+            aria-label="Ir para pasta amarela"
+          ></button>
+          <button
+            class="dot"
+            type="button"
+            role="tab"
+            data-index="1"
+            aria-label="Ir para pasta azul"
+          ></button>
+          <button
+            class="dot"
+            type="button"
+            role="tab"
+            data-index="2"
+            aria-label="Ir para pasta roxa"
+          ></button>
+          <button
+            class="dot"
+            type="button"
+            role="tab"
+            data-index="3"
+            aria-label="Ir para pasta rosa"
+          ></button>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
